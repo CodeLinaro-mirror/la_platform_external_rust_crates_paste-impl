@@ -181,6 +181,19 @@ fn paste_segments(span: Span, segments: &[Segment]) -> Result<TokenStream> {
                 };
                 if ident == "lower" {
                     evaluated.push(last.to_lowercase());
+                } else if ident == "upper" {
+                    evaluated.push(last.to_uppercase());
+                } else if ident == "snake" {
+                    let mut acc = String::new();
+                    let mut prev = '_';
+                    for ch in last.chars() {
+                        if ch.is_uppercase() && prev != '_' {
+                            acc.push('_');
+                        }
+                        acc.push(ch);
+                        prev = ch;
+                    }
+                    evaluated.push(acc.to_lowercase());
                 } else {
                     return Err(Error::new_spanned(span, "unsupported modifier"));
                 }
