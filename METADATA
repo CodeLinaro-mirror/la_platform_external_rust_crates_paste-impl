@@ -1,0 +1,19 @@
+name: "paste-impl"
+description: "Implementation detail of the `paste` crate"
+third_party {
+  url {
+    type: HOMEPAGE
+    value: "https://crates.io/crates/paste-impl"
+  }
+  url {
+    type: GIT
+    value: "https://github.com/dtolnay/paste"
+  }
+  version: "0.1.10"
+  license_type: NOTICE
+  last_upgrade_date {
+    year: 2020
+    month: 4
+    day: 17
+  }
+}
