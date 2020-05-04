@@ -1,6 +1,6 @@
 [package]
 name = "paste-impl"
-version = "0.1.11"
+version = "0.1.12"
 authors = ["David Tolnay <dtolnay@gmail.com>"]
 edition = "2018"
 license = "MIT OR Apache-2.0"
@@ -9,9 +9,6 @@ repository = "https://github.com/dtolnay/paste"
 
 [lib]
 proc-macro = true
-
-[badges]
-travis-ci = { repository = "dtolnay/paste" }
 
 [dependencies]
 proc-macro-hack = "0.5"
