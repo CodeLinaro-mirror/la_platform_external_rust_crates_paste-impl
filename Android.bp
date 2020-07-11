@@ -5,11 +5,6 @@ rust_proc_macro {
     crate_name: "paste_impl",
     srcs: ["src/lib.rs"],
     edition: "2018",
-    rustlibs: [
-        "libproc_macro2",
-        "libquote",
-        "libsyn",
-    ],
     proc_macros: [
         "libproc_macro_hack",
     ],
@@ -17,7 +12,3 @@ rust_proc_macro {
 
 // dependent_library ["feature_list"]
 //   proc-macro-hack-0.5.16
-//   proc-macro2-1.0.18 "default,proc-macro"
-//   quote-1.0.7 "default,proc-macro"
-//   syn-1.0.33 "clone-impls,default,derive,parsing,printing,proc-macro,quote"
-//   unicode-xid-0.2.1 "default"
